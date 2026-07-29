@@ -1,0 +1,39 @@
+# --- Данные ---
+# Сырой датасет не хранится в репозитории (лицензия Kaggle + вес файла).
+# Инструкция по скачиванию — в README.md.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Виртуальные окружения ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Прочее ---
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
+
+# --- Артефакты / кэш ---
+.pytest_cache/
+.mypy_cache/
+.ipython/
